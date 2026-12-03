@@ -7,7 +7,7 @@ Open `index.html` in a browser.
 
 ## Publish with GitHub Pages
 1. Sign in to GitHub.
-2. Create a new **public** repository named `965hbdhjbx.github.io` (replace this with your exact GitHub username if different).
+2. Use your existing public repository `sadhaasivanj/sadhaasivanj.github.io` (the repository for this portfolio).
 3. Upload `index.html`, `style.css`, `script.js` and the whole `images` folder to the repository root.
 4. Open **Settings → Pages**.
 5. Under Build and deployment, select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
