@@ -1,4 +1,4 @@
-# Sadhaasivan J — Personal Portfolio (v3.2)
+# Sadhaasivan J — Personal Portfolio
 
 A responsive, single-page portfolio built with HTML, CSS and JavaScript.
 
