@@ -196,3 +196,7 @@ footer a:hover{color:#fff}
 .utility-bar,.site-header{padding-left:max(6vw,calc((100vw - 1180px)/2));padding-right:max(6vw,calc((100vw - 1180px)/2))}
 .headshot figcaption span{display:block;line-height:1.45}
 @media(max-width:850px){.fact-value{font-size:1.3rem}}
+
+
+/* Profile details and social links */
+.profile-meta{margin-top:24px!important;padding-top:16px;border-top:1px solid var(--rule);font-size:.94rem}.profile-meta strong{color:var(--navy)}.social-links{display:flex;gap:14px;margin-top:10px}.social-links a,.footer-social a{color:var(--gold);font-size:.82rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}.footer-social a{color:#e3c27a;font-size:.9rem}
